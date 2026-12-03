@@ -6,7 +6,7 @@
  * Classe réussites qui on pour champs : id, titre, legende, photo, inventeur, date, lieu, liste de paragraphes, liste de minireussites 
  */
 
-class Réussite
+class Reussite
 {
     private int $id;
     private string $titre;
@@ -123,12 +123,12 @@ class Réussite
 
     public function ajoutParagraphe(string $paragraphe): void
     {
-        $this->paragraphes[]->add($paragraphe);
+        $this->paragraphes[] = $paragraphe;
     }
 
     public function ajoutMiniReussite(string $miniReussite): void
     {
-        $this->minireussites[]->add($miniReussite);
+        $this->minireussites[] = $miniReussite;
     }
 
     public function suppParagraphe(string $paragraphe): void
