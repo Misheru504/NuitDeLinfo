@@ -1,0 +1,14 @@
+.content{
+    margin-left: 10%;
+    width: 80%;
+    background-color: aqua;
+    height: 1000px;
+}
+.texte{
+    padding-top: 10%;
+}
+.insideContent{
+    margin-left: 10%;
+    width: 80%;
+    background-color: aliceblue;
+}
