@@ -45,23 +45,13 @@
     // vérifie que le controller requêté existe
     // sinon page d'erreur
     // idem pour l'action
-
-    $estRequeteApi = isset($_SERVER['REQUEST_URI']) && str_contains($_SERVER['REQUEST_URI'], '/api/');
-    $dossierController = $estRequeteApi ? 'api' : 'controller';
-    $prefixController = $estRequeteApi ? 'Api' : '';
-
-    $controller = $prefixController.$controller.'Controller'; // la variable controller ne contenait qu'une partie du nom du fichier, on le complète
-    $filename = ROOT_PATH.'/'.$dossierController.'/'.$controller.'.php';
+    $controller .='Controller'; // la variable controller ne contenait qu'une partie du nom du fichier, on le complète
+    $filename = ROOT_PATH.'/controller/'.$controller.'.php';
     //print_r('filename = '.$filename);
     if(file_exists($filename)){
         // le fichier du controller existe
         // inclut le fichier de class du controller
-        require_once ROOT_PATH.'/'.$dossierController.'/'.$prefixController.'AuthController.php';
         require_once $filename;
-        if($estRequeteApi)
-        {
-            require_once ROOT_PATH . "/api/ApiResponse.php";
-        }
 
         if(method_exists($controller, $action)){
             //print_r('Le controller et l\'action existe');
