@@ -15,7 +15,7 @@
             <div class = "texte">
                 Titre pour la presentation du contexte
                 <div class = "insideContent">
-                    Presentation du contexte
+                    A travers l'exposition "titre" se découle ce que j'ai pu témoigner lors de mon voyage futuristic, dans lequel j'ai redécouvert les inventions de l'Homme, et leur potentiel pour le moment inexploité. Pourtant, je les ai vues de mes propres yeux, et aujourd'hui c'est à travers cette expérience que je souhaite vous présenter les prouesses ainsi que l'avenir de l'Humanité.
                 </div>
             </div>
         </div>
