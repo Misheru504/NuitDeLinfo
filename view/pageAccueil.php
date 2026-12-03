@@ -11,11 +11,22 @@
     </head>
     <body>
         <?php require 'view/bases/banniere.php'; ?>
-        <div class = "content">
-            <div class = "texte">
-                Titre pour la presentation du contexte
-                <div class = "insideContent">
-                    A travers l'exposition "titre" se découle ce que j'ai pu témoigner lors de mon voyage futuristic, dans lequel j'ai redécouvert les inventions de l'Homme, et leur potentiel pour le moment inexploité. Pourtant, je les ai vues de mes propres yeux, et aujourd'hui c'est à travers cette expérience que je souhaite vous présenter les prouesses ainsi que l'avenir de l'Humanité.
+        <div class="content">
+            <div class="texte">
+                <h2>Bienvenue au Musée des Réussites</h2>
+                <div class="insideContent">
+                    <p>
+                        À travers l'exposition « Les réussites de l'Humanité »,
+                        découvrez ce que j'ai pu observer lors de mon voyage
+                        futuriste. J'y ai redécouvert les inventions de l'Homme
+                        et leur potentiel, parfois encore inexploité.
+
+                        Pourtant, je les ai vues de mes propres yeux.
+                        Aujourd'hui, c'est à travers cette expérience que
+                        je souhaite vous présenter les prouesses du passé,
+                        les innovations du présent ainsi que les perspectives
+                        et les réussites futures de l'Humanité.
+                    </p>
                 </div>
             </div>
         </div>
