@@ -4,6 +4,6 @@ class AccueilController
 {
     static function showPage()
     {
-        print("Bienvenue sur le site !");
+        require __DIR__ . '/../view/pageAccueil.php';
     }
 }
