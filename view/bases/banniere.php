@@ -1,10 +1,10 @@
-<div class = "banniere">
-    <div class = "logo">
-        <div class = "image">
-            mettre image
-        </div>
-        <div class = "titre">
-            Titre de la nuit de l'info
+<div class="banniere">
+    <div class="logo">
+        <img src="img/logo.png" alt="Logo du musée">
+
+        <div class="titre">
+            <h1>Musée des Réussites</h1>
+            <p>2006 — 2046 | 40 ans d'innovations et de succès</p>
         </div>
     </div>
 </div>

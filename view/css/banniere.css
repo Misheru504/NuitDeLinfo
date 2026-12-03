@@ -1,11 +1,36 @@
-.banniere{
-    width:100%;
-    height: 150px;
-    background-color: green;
+.banniere {
+    width: 100%;
+    height: 160px;
+    background: linear-gradient(110deg, #101936, #29205c);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
 }
-.titre{
-    margin-left: 10%;
+
+.logo {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding-left: 5%;
+    gap: 30px;
 }
-.image{
-    width: 10%;
+
+.logo img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.titre {
+    color: white;
+}
+
+.titre h1 {
+    font-size: 38px;
+    margin: 0;
+}
+
+.titre p {
+    color: #b9c5e8;
+    font-size: 16px;
+    margin-top: 10px;
 }
