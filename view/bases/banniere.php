@@ -1,6 +1,6 @@
 <div class="banniere">
     <div class="logo">
-        <img src="img/logo.png" alt="Logo du musée">
+        <img src="view/img/logo.png" alt="Logo du musée">
 
         <div class="titre">
             <h1>Musée des Réussites</h1>
