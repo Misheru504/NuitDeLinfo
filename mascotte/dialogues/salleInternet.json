@@ -27,7 +27,7 @@
         },
         "ia": {
             "text": "L'IA générative sait écrire des textes, dessiner des images ou répondre à des questions. Un peu comme moi… mais en beaucoup plus bavarde.",
-            "emotion": "nerd",
+            "emotion": "tsundere",
             "choices": [
                 { "label": "Tu es une IA, toi ?", "next": "ia_komi" },
                 { "label": "Salle suivante", "next": "suite" }
@@ -35,7 +35,7 @@
         },
         "ia_komi": {
             "text": "Moi ? Je suis juste une guide avec quelques répliques bien préparées. Mais ça reste un secret entre nous.",
-            "emotion": "wink",
+            "emotion": "shy",
             "choices": [
                 { "label": "Promis !", "next": "suite" },
                 { "label": "Revoir le smartphone", "next": "smartphone" }

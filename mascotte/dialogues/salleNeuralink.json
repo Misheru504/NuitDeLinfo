@@ -3,7 +3,7 @@
     "dialogues": {
         "welcome": {
             "text": "Salle Neuralink ! Ici, on parle d'une puce qui permet de relier le cerveau à un ordinateur. Rien que ça.",
-            "emotion": "surprised",
+            "emotion": "nerd",
             "choices": [
                 { "label": "Comment ça marche ?", "next": "fonctionnement" },
                 { "label": "Ça sert à quoi ?", "next": "utilite" }
@@ -35,7 +35,7 @@
         },
         "cadeau": {
             "text": "Hmm… je capte mal. Il faudra attendre le 25 comme tout le monde !",
-            "emotion": "happy",
+            "emotion": "tsundere",
             "choices": [
                 { "label": "Salle suivante", "next": "suite" }
             ]

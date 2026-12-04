@@ -46,14 +46,14 @@
         },
         "compliment": {
             "text": "Hihi, merci ! Bon, assez parlé de moi, il y a des inventions qui t'attendent.",
-            "emotion": "happy",
+            "emotion": "shy",
             "choices": [
                 { "label": "Voir les salles", "next": "salles" }
             ]
         },
         "solo": {
             "text": "Pas de souci ! Je reste dans mon coin. Si tu te perds, je suis là.",
-            "emotion": "wink",
+            "emotion": "tsundere",
             "choices": [
                 { "label": "Finalement, guide-moi", "next": "intro" }
             ]
