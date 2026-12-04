@@ -10,7 +10,11 @@
 </head>
 <body>
     <?php require 'view/bases/banniere.php'; ?>
-
+    <?php
+    $dialoguePath = 'mascotte/dialogues/salleInternet.json';
+    $positionMascotte = 'right';
+    require 'view/bases/mascotte.php';
+    ?>
     <div class="content">
         <div class="texte">
             <h2>Salle 1 — Salle Internet</h2>
