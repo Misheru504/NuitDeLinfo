@@ -1,0 +1,62 @@
+{
+    "start": "welcome",
+    "dialogues": {
+        "welcome": {
+            "text": "Coucou ! Moi c'est Komi. Je fais la visite du Musée des Réussites avec toi, si tu veux bien.",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Avec plaisir !", "next": "intro" },
+                { "label": "Je préfère visiter seul", "next": "solo" }
+            ]
+        },
+        "intro": {
+            "text": "Super ! Ici, on expose les plus belles inventions de l'Humanité, d'hier à demain. Il y a quatre salles, tu les vois sur la carte juste là.",
+            "emotion": "idle",
+            "choices": [
+                { "label": "C'est quoi, ces salles ?", "next": "salles" },
+                { "label": "Tu me conseilles quoi ?", "next": "conseil" },
+                { "label": "Et toi, tu es qui ?", "next": "komi" }
+            ]
+        },
+        "salles": {
+            "text": "Internet, Neuralink, Santé & Énergie et Espace. Clique sur une salle de la carte, ou choisis ici !",
+            "emotion": "nerd",
+            "choices": [
+                { "label": "Salle Internet", "action": "navigate", "url": "index.php?controller=salleInternet&action=showPage" },
+                { "label": "Salle Neuralink", "action": "navigate", "url": "index.php?controller=salleNeuralink&action=showPage" },
+                { "label": "Salle Santé & Énergie", "action": "navigate", "url": "index.php?controller=salleSanteEnergie&action=showPage" },
+                { "label": "Salle Espace", "action": "navigate", "url": "index.php?controller=salleEspace&action=showPage" }
+            ]
+        },
+        "conseil": {
+            "text": "Commence par la salle Internet, c'est la plus proche de ton quotidien. Et garde l'Espace pour la fin… c'est ma préférée.",
+            "emotion": "wink",
+            "choices": [
+                { "label": "Allons-y !", "action": "navigate", "url": "index.php?controller=salleInternet&action=showPage" },
+                { "label": "Je veux choisir moi-même", "next": "salles" }
+            ]
+        },
+        "komi": {
+            "text": "Je suis la guide du musée ! Pour les fêtes, on m'a prêté un bonnet. Je l'aime bien, je crois que je vais le garder.",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Il te va bien !", "next": "compliment" },
+                { "label": "On visite ?", "next": "salles" }
+            ]
+        },
+        "compliment": {
+            "text": "Hihi, merci ! Bon, assez parlé de moi, il y a des inventions qui t'attendent.",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Voir les salles", "next": "salles" }
+            ]
+        },
+        "solo": {
+            "text": "Pas de souci ! Je reste dans mon coin. Si tu te perds, je suis là.",
+            "emotion": "wink",
+            "choices": [
+                { "label": "Finalement, guide-moi", "next": "intro" }
+            ]
+        }
+    }
+}

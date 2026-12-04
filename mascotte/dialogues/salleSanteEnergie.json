@@ -1,0 +1,53 @@
+{
+    "start": "welcome",
+    "dialogues": {
+        "welcome": {
+            "text": "Bienvenue en salle Santé & Énergie ! Deux inventions ici : une pour prendre soin de nous, l'autre pour prendre soin de la planète.",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Les vaccins à ARN", "next": "arn" },
+                { "label": "Le réacteur thermonucléaire", "next": "fusion" }
+            ]
+        },
+        "arn": {
+            "text": "Les vaccins à ARN messager donnent à nos cellules une sorte de « mode d'emploi » pour reconnaître un virus. Le corps apprend, sans tomber malade.",
+            "emotion": "nerd",
+            "choices": [
+                { "label": "Pourquoi c'est une réussite ?", "next": "arn_reussite" },
+                { "label": "Voir le réacteur", "next": "fusion" }
+            ]
+        },
+        "arn_reussite": {
+            "text": "Parce qu'on peut les concevoir très vite face à un nouveau virus. Des années de recherche qui ont fini par payer, au bon moment.",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Voir le réacteur", "next": "fusion" },
+                { "label": "Salle suivante", "next": "suite" }
+            ]
+        },
+        "fusion": {
+            "text": "Le réacteur thermonucléaire reproduit ce qui se passe au cœur du Soleil : la fusion. Beaucoup d'énergie, presque pas de déchets.",
+            "emotion": "surprised",
+            "choices": [
+                { "label": "Un Soleil sur Terre ?", "next": "fusion_detail" },
+                { "label": "Salle suivante", "next": "suite" }
+            ]
+        },
+        "fusion_detail": {
+            "text": "Oui ! Il faut chauffer à plus de 100 millions de degrés. De quoi faire fondre tous les bonhommes de neige du monde… Désolée, les bonhommes de neige.",
+            "emotion": "wink",
+            "choices": [
+                { "label": "Revoir les vaccins", "next": "arn" },
+                { "label": "Salle suivante", "next": "suite" }
+            ]
+        },
+        "suite": {
+            "text": "Il reste une salle, et c'est ma préférée : l'Espace ! Tu viens ?",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Salle Espace", "action": "navigate", "url": "index.php?controller=salleEspace&action=showPage" },
+                { "label": "Retour à l'accueil", "action": "navigate", "url": "index.php?controller=accueil&action=showPage" }
+            ]
+        }
+    }
+}

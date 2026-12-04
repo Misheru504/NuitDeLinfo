@@ -10,6 +10,11 @@
 </head>
 <body>
     <?php require 'view/bases/banniere.php'; ?>
+    <?php
+    $dialoguePath = 'mascotte/dialogues/salleSanteEnergie.json';
+    $positionMascotte = 'right';
+    require 'view/bases/mascotte.php';
+    ?>
 
     <div class="content">
         <div class="texte">

@@ -1,0 +1,53 @@
+{
+    "start": "welcome",
+    "dialogues": {
+        "welcome": {
+            "text": "Bienvenue dans la salle Internet ! Ici, on parle de deux inventions qui ont changé notre façon de communiquer.",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Le smartphone", "next": "smartphone" },
+                { "label": "L'IA générative", "next": "ia" }
+            ]
+        },
+        "smartphone": {
+            "text": "Le smartphone à écran tactile ! Un téléphone, un appareil photo, une carte et une bibliothèque… le tout dans une poche. Pas mal, non ?",
+            "emotion": "nerd",
+            "choices": [
+                { "label": "Un détail en plus ?", "next": "smartphone_fun" },
+                { "label": "Et l'IA ?", "next": "ia" }
+            ]
+        },
+        "smartphone_fun": {
+            "text": "Aujourd'hui, il y a plus de smartphones sur Terre que d'humains. Le Père Noël doit avoir du mal à suivre les listes de cadeaux.",
+            "emotion": "wink",
+            "choices": [
+                { "label": "Voir l'IA générative", "next": "ia" },
+                { "label": "Salle suivante", "next": "suite" }
+            ]
+        },
+        "ia": {
+            "text": "L'IA générative sait écrire des textes, dessiner des images ou répondre à des questions. Un peu comme moi… mais en beaucoup plus bavarde.",
+            "emotion": "nerd",
+            "choices": [
+                { "label": "Tu es une IA, toi ?", "next": "ia_komi" },
+                { "label": "Salle suivante", "next": "suite" }
+            ]
+        },
+        "ia_komi": {
+            "text": "Moi ? Je suis juste une guide avec quelques répliques bien préparées. Mais ça reste un secret entre nous.",
+            "emotion": "wink",
+            "choices": [
+                { "label": "Promis !", "next": "suite" },
+                { "label": "Revoir le smartphone", "next": "smartphone" }
+            ]
+        },
+        "suite": {
+            "text": "On continue ? La salle Neuralink est juste à côté, et elle risque de te surprendre.",
+            "emotion": "idle",
+            "choices": [
+                { "label": "Salle Neuralink", "action": "navigate", "url": "index.php?controller=salleNeuralink&action=showPage" },
+                { "label": "Retour à l'accueil", "action": "navigate", "url": "index.php?controller=accueil&action=showPage" }
+            ]
+        }
+    }
+}

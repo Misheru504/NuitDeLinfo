@@ -1,0 +1,53 @@
+{
+    "start": "welcome",
+    "dialogues": {
+        "welcome": {
+            "text": "La salle Espace ! Ma préférée, je te l'avais dit. Ici, l'Humanité a levé les yeux… et elle est partie là-haut.",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Les fusées", "next": "fusees" },
+                { "label": "Les premiers pas sur Mars", "next": "mars" }
+            ]
+        },
+        "fusees": {
+            "text": "Sans les fusées, pas de satellites, pas de GPS, pas de photos de la Terre vue d'en haut. Tout commence par elles.",
+            "emotion": "nerd",
+            "choices": [
+                { "label": "Et aujourd'hui ?", "next": "fusees_detail" },
+                { "label": "Voir Mars", "next": "mars" }
+            ]
+        },
+        "fusees_detail": {
+            "text": "Aujourd'hui, certaines reviennent même se poser toutes seules pour être réutilisées. Le traîneau du Père Noël n'a qu'à bien se tenir.",
+            "emotion": "wink",
+            "choices": [
+                { "label": "Voir Mars", "next": "mars" },
+                { "label": "Terminer la visite", "next": "fin" }
+            ]
+        },
+        "mars": {
+            "text": "Les premiers pas de l'Homme sur Mars… Un voyage de plusieurs mois pour poser le pied sur une autre planète. Ça me donne des frissons.",
+            "emotion": "surprised",
+            "choices": [
+                { "label": "Tu voudrais y aller ?", "next": "mars_komi" },
+                { "label": "Terminer la visite", "next": "fin" }
+            ]
+        },
+        "mars_komi": {
+            "text": "Peut-être un jour ! Mais il paraît qu'il fait -60 °C là-bas. Il me faudrait une écharpe en plus du bonnet.",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Revoir les fusées", "next": "fusees" },
+                { "label": "Terminer la visite", "next": "fin" }
+            ]
+        },
+        "fin": {
+            "text": "Et voilà, tu as fait le tour du musée ! Merci de m'avoir accompagnée. Passe de belles fêtes, et reviens quand tu veux.",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Retour à l'accueil", "action": "navigate", "url": "index.php?controller=accueil&action=showPage" },
+                { "label": "Revoir la salle", "next": "welcome" }
+            ]
+        }
+    }
+}
