@@ -31,4 +31,14 @@ class PorteManager
             ':sensTirage' => $sensTirage
         ]);
     }
+
+    public function getPorteById($id)
+{
+    $sql = "SELECT * FROM Porte WHERE id = :id";
+
+    $requete = $this->db->prepare($sql);
+    $requete->execute([':id' => $id]);
+
+    return $requete->fetch(PDO::FETCH_ASSOC);
+}
 }
