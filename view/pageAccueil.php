@@ -31,10 +31,41 @@
                 <div class = "titreCarte">
                     Carte de visite Musée
                 </div>
+                
+
+                <div class="titreCarte">
+                    Carte interactive du Musée
+                </div>
+
+                <div class="containerMusee">
+                    <img src="view/img/muse.jpeg" alt="Carte du Musée des Réussites">
+
+                    <!-- Salle 1 : Smartphones -->
+                    <a href="1.php" class="zone salle1" title="Smartphones - Révolution Mobile"></a>
+
+                    <!-- Salle 2 : Intelligence artificielle -->
+                    <a href="2.php" class="zone salle2" title="Intelligence Artificielle"></a>
+
+                    <!-- Salle 3 : Réacteur thermonucléaire -->
+                    <a href="3.php" class="zone salle3" title="Réacteur thermonucléaire"></a>
+
+                    <!-- Salle 4 : Lanceur réutilisable -->
+                    <a href="4.php" class="zone salle4" title="Lanceur réutilisable"></a>
+
+                    <!-- Salle 5 : Biotechnologie -->
+                    <a href="5.php" class="zone salle5" title="Vaccin ARNm - Biotechnologie"></a>
+
+                    <!-- Salle 6 : Mars -->
+                    <a href="6.php" class="zone salle6" title="Premiers pas sur Mars"></a>
+
+                    <!-- Salle 7 : Porte connectée -->
+                    <a href="7.php" class="zone salle7" title="Porte connectée"></a>
+
+                    <!-- Salle 8 : Exposition d'art -->
+                    <a href="8.php" class="zone salle8" title="Exposition d'art"></a>
+                </div>
             </div>
         </div>
         <?php require 'view/bases/footer.php'; ?>
     </body>
 </html>
-
-

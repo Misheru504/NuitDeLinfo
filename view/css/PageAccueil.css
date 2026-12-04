@@ -44,3 +44,108 @@
     color: #f0f2f8;
     font-size: 20px;
 }
+
+/*Partie Carte Interactive*/
+.titreCarte {
+    padding-top: 5%;
+    padding-bottom: 25px;
+    color: #f0f2f8;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Conteneur de la carte */
+.containerMusee {
+    position: relative;
+    width: 90%;
+    margin: auto;
+}
+
+/* Image du musée */
+.containerMusee img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+/* Zones cliquables */
+.zone {
+    position: absolute;
+    display: block;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+/* Effet au survol */
+.zone:hover {
+    background-color: rgba(0, 200, 255, 0.18);
+    box-shadow: inset 0 0 0 3px #00d9ff;
+}
+
+/* Salle 1 : Smartphones */
+.salle1 {
+    left: 11.36%;
+    top: 7.81%;
+    width: 20.6%;
+    height: 29.3%;
+}
+
+/* Salle 2 : IA */
+.salle2 {
+    left: 32.03%;
+    top: 7.81%;
+    width: 20.81%;
+    height: 29.3%;
+}
+
+/* Salle 3 : Réacteur */
+.salle3 {
+    left: 53%;
+    top: 7.81%;
+    width: 22.37%;
+    height: 29.3%;
+}
+
+/* Salle 4 : Lanceur */
+.salle4 {
+    left: 75.57%;
+    top: 7.81%;
+    width: 17.33%;
+    height: 44%;
+}
+
+/* Salle 5 : Biotechnologie */
+.salle5 {
+    left: 5.68%;
+    top: 37.1%;
+    width: 26.35%;
+    height: 42.3%;
+}
+
+/* Salle 6 : Mars */
+.salle6 {
+    left: 32.1%;
+    top: 51.7%;
+    width: 23.08%;
+    height: 27.6%;
+}
+
+/* Salle 7 : Porte connectée */
+.salle7 {
+    left: 55.33%;
+    top: 51.7%;
+    width: 17.05%;
+    height: 27.6%;
+}
+
+/* Salle 8 : Exposition d'art */
+.salle8 {
+    left: 72.58%;
+    top: 51.7%;
+    width: 20.31%;
+    height: 27.6%;
+}
+
