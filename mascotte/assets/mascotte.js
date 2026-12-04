@@ -4,7 +4,6 @@ class Mascotte {
 
         this.config = {
             dialogues: element.dataset.dialogue,
-            outfit: element.dataset.outfit || "tenue-1",
             position: element.dataset.position || "right",
         };
 
@@ -40,7 +39,7 @@ class Mascotte {
                 </div>
 
                 <img class="mascotte-character"
-                     src="mascotte/assets/sprites/${this.config.outfit}/idle.png"
+                     src="mascotte/assets/sprites/idle.jpg"
                      alt="Mascotte">
 
             </div>
@@ -85,7 +84,7 @@ class Mascotte {
 
     setEmotion(emotion) {
         this.character.src =
-            `mascotte/assets/sprites/${emotion}.png`;
+            `mascotte/assets/sprites/${emotion}.jpg`;
     }
 
     handleChoice(choice) {
