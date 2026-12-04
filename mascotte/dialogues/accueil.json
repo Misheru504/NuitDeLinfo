@@ -1,0 +1,41 @@
+{
+    "start": "welcome",
+    "dialogues": 
+    {
+        "welcome": 
+        {
+            "text": "Coucou ! Bienvenue au musée !",
+            "emotion": "happy",
+            "choices": [
+                {
+                    "label": "Découvrir le musée",
+                    "next": "discovery"
+                },
+                {
+                    "label": "Voir le programme",
+                    "action": "navigate",
+                    "url": "/programme"
+                },
+                {
+                    "label": "Plus tard !",
+                    "action": "close"
+                }
+            ]
+        },
+        "discovery": {
+            "text": "Il y a plein de choses à faire !",
+            "emotion": "nerd",
+            "choices": [
+                {
+                    "label": "Voir le programme",
+                    "action": "navigate",
+                    "url": "/programme"
+                },
+                {
+                    "label": "Retour à l'accueil",
+                    "next": "welcome"
+                }
+            ]
+        }
+    }
+}
