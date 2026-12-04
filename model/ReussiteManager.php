@@ -13,7 +13,7 @@ class ReussitesManager
             $this->reussites[] = new Reussite(4, "Porte connecté", "Porte intelligent connectée permettant de contrôler l'accès à un espace sécurisé via une application mobile.", "Porte connecté.png", "Yanis OUADAH 4", new DateTime("2035-04-01"), "Europe", ["Paragraphe 4"], ["Mini-réussite 4"]);
             $this->reussites[] = new Reussite(5, "Vaccins à ARN messager", "Vaccins innovants utilisant l'ARN messager pour stimuler une réponse immunitaire contre des pathogènes spécifiques.", "Vaccins à ARN messager.png", "Pfizer-BioNTech", new DateTime("2020-01-01"), "États-Unis", ["Paragraphe 5"], ["Mini-réussite 5"]);
             $this->reussites[] = new Reussite(6, "Premier pas de l'homme sur Mars", "Arrivé de l'homme sur Mars et y effectue les premiers pas ", "Premier pas de l'homme sur Mars.png", "SpaceX / NASA / CNSA", new DateTime("2035-06-01"), "Mars", ["Paragraphe 6"], ["Mini-réussite 6"]);
-            $this->reussites[] = new Reussite(7, "Titre 7", "Légende 7", "photo7.png", "Inventeur 7", new DateTime("2023-07-01"), "Lieu 7", ["Paragraphe 7"], ["Mini-réussite 7"]);
+            $this->reussites[] = new Reussite(7, "Réacteur thermonucléaire", "comme le deutérium et le tritium, deux isotopes de l'hydrogène, chauffés à très haute température (environ 150 millions de degrés Celsius)", "Réacteur thermonucléaire.png", "Union Européenne", new DateTime("2045-07-01"), "France", ["Paragraphe 7"], ["Mini-réussite 7"]);
             $this->reussites[] = new Reussite(8, "Titre 8", "Légende 8", "photo8.png", "Inventeur 8", new DateTime("2023-08-01"), "Lieu 8", ["Paragraphe 8"], ["Mini-réussite 8"]);
         }
         return $this->reussites;
