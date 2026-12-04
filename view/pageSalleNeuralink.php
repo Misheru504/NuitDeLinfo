@@ -37,9 +37,9 @@
                     <?php endforeach; ?>
                 </div>
             </div>
+                    <!-- Clement à mettre la -->
         </div>
     </div>
-
     <?php require 'view/bases/footer.php'; ?>
 </body>
 </html>
