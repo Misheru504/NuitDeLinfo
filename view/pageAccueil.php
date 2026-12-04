@@ -41,16 +41,16 @@
                     <img src="img/muse.jpeg" alt="Carte du Musée des Réussites">
 
                     <!-- Salle 1 : Smartphones -->
-                    <a href="1.php" class="zone salle1" title="Smartphones - Révolution Mobile"></a>
+                    <a href="http://localhost/NuitDeLinfo/index.php?controller=salleInternet&action=showPage" class="zone salle1" title="Smartphones - Révolution Mobile"></a>
 
                     <!-- Salle 2 : Intelligence artificielle -->
                     <a href="2.php" class="zone salle2" title="Intelligence Artificielle"></a>
 
                     <!-- Salle 3 : Réacteur thermonucléaire -->
-                    <a href="3.php" class="zone salle3" title="Réacteur thermonucléaire"></a>
+                    <a href="http://localhost/NuitDeLinfo/index.php?controller=salleSanteEnergie&action=showPage" class="zone salle3" title="Réacteur thermonucléaire"></a>
 
                     <!-- Salle 4 : Lanceur réutilisable -->
-                    <a href="4.php" class="zone salle4" title="Lanceur réutilisable"></a>
+                    <a href="http://localhost/NuitDeLinfo/index.php?controller=salleEspace&action=showPage" class="zone salle4" title="Lanceur réutilisable"></a>
 
                     <!-- Salle 5 : Biotechnologie -->
                     <a href="5.php" class="zone salle5" title="Vaccin ARNm - Biotechnologie"></a>
