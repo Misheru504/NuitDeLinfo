@@ -73,79 +73,21 @@
 
     <div class="jeu-porte">
 
-        <h2>Le défi de la porte mystère</h2>
-        <p>Alors, faut-il tirer ou pousser ? À toi de découvrir !</p>
+    <h2>Le défi de la porte mystère</h2>
+    <p>Alors, faut-il tirer ou pousser ? À toi de découvrir !</p>
 
-        <?php
-        $porteManager = new PorteManager();
-        $tirageManager = new TirageManager();
-        $personneManager = new PersonneManager();
+    <div class="porte-image">
 
-        $portes = $porteManager->getPortes();
-        $personnes = $personneManager->getPersonnes();
+        <img src="view/image/porte.png" alt="Porte mystère">
 
-        if (!empty($portes)) :
-            $porte = $portes[0];
-            $nombreTrolles = $tirageManager->compterPersonnesTrollees();
-        ?>
+        <button type="button" class="bouton-porte bouton-tirer">
+            TIRER
+        </button>
 
-            <form method="POST"
-                  action="<?= BASE_URL ?>/index.php?controller=Porte&action=jouer">
+        <button type="button" class="bouton-porte bouton-pousser">
+            POUSSER
+        </button>
 
-                <input type="hidden" name="csrf_token"
-                       value="<?= htmlspecialchars($_SESSION['csrf_token']) ?>">
-
-                <label for="personne">Qui tente sa chance ?</label>
-
-                <select name="id_personne" id="personne" required>
-                    <option value="">Choisir une personne</option>
-
-                    <?php foreach ($personnes as $personne) : ?>
-                        <option value="<?= (int) $personne['id'] ?>">
-                            <?= htmlspecialchars($personne['prenom'] . ' ' . $personne['nom']) ?>
-                        </option>
-                    <?php endforeach; ?>
-                </select>
-
-                <div class="porte-image">
-                    <img src="<?= BASE_URL ?>/view/image/porte.png"
-                         alt="Porte mystère">
-
-                    <button type="submit" name="sensTirage" value="tirer"
-                            class="bouton-porte bouton-tirer">
-                        TIRER
-                    </button>
-
-                    <button type="submit" name="sensTirage" value="pousser"
-                            class="bouton-porte bouton-pousser">
-                        POUSSER
-                    </button>
-                </div>
-
-            </form>
-
-            <p class="compteur-troll">
-                Personnes trollées : <?= (int) $nombreTrolles ?>
-            </p>
-
-        <?php else : ?>
-            <p>Aucune porte n'est enregistrée dans la base de données.</p>
-        <?php endif; ?>
-
-    </div>
-
-    <div class="porte-actions">
-        <a href="<?= BASE_URL ?>/index.php?controller=Personne&action=afficherPersonnes">
-            Gestion des personnes
-        </a>
-
-        <a href="<?= BASE_URL ?>/index.php?controller=Porte&action=afficherPortes">
-            Gestion des portes
-        </a>
-
-        <a href="<?= BASE_URL ?>/index.php?controller=Tirage&action=afficherTirages">
-            Historique des passages
-        </a>
     </div>
 
 </div>
