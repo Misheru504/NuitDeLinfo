@@ -41,7 +41,51 @@
                     <?php endforeach; ?>
                 </div>
             </div>
-                    <!-- Clement à mettre la -->
+                                    
+                <div class="porte-connectee">
+
+                    <h2>🚪 Porte connectée</h2>
+
+                    <p>
+                        Découvrez notre porte intelligente capable de reconnaître
+                        les personnes et d'analyser les passages.
+                    </p>
+
+                    <div class="porte-infos">
+
+                        <div class="porte-carte">
+                            <h3>Identification</h3>
+                            <p>Reconnaissance biométrique des personnes.</p>
+                        </div>
+
+                        <div class="porte-carte">
+                            <h3>Compteur de passages</h3>
+                            <p>Nombre de personnes ayant utilisé la porte.</p>
+                        </div>
+
+                        <div class="porte-carte">
+                            <h3>Analyse du tirage</h3>
+                            <p>Mesure de la force exercée sur la poignée.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="porte-actions">
+                        <a href="<?= BASE_URL ?>/index.php?controller=Personne&action=afficherPersonnes">
+                            Gestion des personnes
+                        </a>
+
+                        <a href="<?= BASE_URL ?>/index.php?controller=Porte&action=afficherPortes">
+                            Gestion des portes
+                        </a>
+
+                        <a href="<?= BASE_URL ?>/index.php?controller=Tirage&action=afficherTirages">
+                            Historique des passages
+                        </a>
+                    </div>
+
+                </div>
+
         </div>
     </div>
     <?php require 'view/bases/footer.php'; ?>
