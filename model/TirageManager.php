@@ -43,4 +43,16 @@ class TirageManager
         $sql = "SELECT COUNT(*) FROM Tirage";
         return $this->db->query($sql)->fetchColumn();
     }
+
+
+public function compterPersonnesTrollees()
+{
+    $sql = "SELECT COUNT(DISTINCT T.id_personne)
+            FROM Tirage T
+            INNER JOIN Porte P ON T.id_porte = P.id
+            WHERE T.sensTirage <> P.sensTirage";
+
+    return $this->db->query($sql)->fetchColumn();
+}
+
 }
