@@ -7,13 +7,11 @@
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
     padding-bottom: 60px;
 }
-
 .texte {
     padding-top: 60px;
     margin-left: 5%;
     margin-right: 5%;
 }
-
 .texte h2 {
     color: white;
     font-size: 32px;
@@ -21,7 +19,6 @@
     margin-bottom: 35px;
     padding-left: 20px;
 }
-
 .insideContent {
     margin-left: 5%;
     width: 90%;
@@ -31,7 +28,6 @@
     box-sizing: border-box;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
-
 .insideContent p {
     color: #252b45;
     font-size: 18px;
@@ -39,13 +35,7 @@
     text-align: justify;
     margin: 0;
 }
-.titreCarte{
-    padding-top: 5%;
-    color: #f0f2f8;
-    font-size: 20px;
-}
-
-/*Partie Carte Interactive*/
+/* CARTE INTERACTIVE */
 .titreCarte {
     padding-top: 5%;
     padding-bottom: 25px;
@@ -54,14 +44,12 @@
     font-weight: bold;
     text-align: center;
 }
-
-/* Conteneur de la carte */
+/* Conteneur de l'image */
 .containerMusee {
     position: relative;
     width: 90%;
     margin: auto;
 }
-
 /* Image du musée */
 .containerMusee img {
     width: 100%;
@@ -69,7 +57,6 @@
     display: block;
     border-radius: 12px;
 }
-
 /* Zones cliquables */
 .zone {
     position: absolute;
@@ -78,74 +65,36 @@
     border-radius: 8px;
     transition: background-color 0.2s, box-shadow 0.2s;
 }
-
 /* Effet au survol */
 .zone:hover {
-    background-color: rgba(0, 200, 255, 0.18);
+    background-color: rgba(0, 200, 255, 0.20);
     box-shadow: inset 0 0 0 3px #00d9ff;
 }
-
-/* Salle 1 : Smartphones */
+/* SALLE 1 : INTERNET */
 .salle1 {
     left: 11.36%;
-    top: 7.81%;
-    width: 20.6%;
-    height: 29.3%;
+    top: 7.8%;
+    width: 20.4%;
+    height: 28.9%;
 }
-
-/* Salle 2 : IA */
+/* SALLE 2 : NEURALINK / CONNECTÉ */
 .salle2 {
-    left: 32.03%;
-    top: 7.81%;
-    width: 20.81%;
-    height: 29.3%;
+    left: 31.8%;
+    top: 7.8%;
+    width: 60.5%;
+    height: 28.9%;
 }
-
-/* Salle 3 : Réacteur */
+/* SALLE 3 : SANTÉ / ÉNERGIE */
 .salle3 {
-    left: 53%;
-    top: 7.81%;
-    width: 22.37%;
-    height: 29.3%;
+    left: 7.8%;
+    top: 51.8%;
+    width: 39.1%;
+    height: 28.6%;
 }
-
-/* Salle 4 : Lanceur */
+/* SALLE 4 : ESPACE */
 .salle4 {
-    left: 75.57%;
-    top: 7.81%;
-    width: 17.33%;
-    height: 44%;
+    left: 55%;
+    top: 39.1%;
+    width: 37.6%;
+    height: 41.7%;
 }
-
-/* Salle 5 : Biotechnologie */
-.salle5 {
-    left: 5.68%;
-    top: 37.1%;
-    width: 26.35%;
-    height: 42.3%;
-}
-
-/* Salle 6 : Mars */
-.salle6 {
-    left: 32.1%;
-    top: 51.7%;
-    width: 23.08%;
-    height: 27.6%;
-}
-
-/* Salle 7 : Porte connectée */
-.salle7 {
-    left: 55.33%;
-    top: 51.7%;
-    width: 17.05%;
-    height: 27.6%;
-}
-
-/* Salle 8 : Exposition d'art */
-.salle8 {
-    left: 72.58%;
-    top: 51.7%;
-    width: 20.31%;
-    height: 27.6%;
-}
-
