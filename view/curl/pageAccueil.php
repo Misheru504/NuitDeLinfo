@@ -30,7 +30,7 @@ echo "   Link : curl.exe http://localhost/NuitDeLinfo/?controller=SalleSanteEner
 
 echo "4 - NEURALINK\n";
 echo "   Découvrez les avancées des interfaces cerveau-machine.\n\n";
-echo "   Link : curl.exe http://localhost/NuitDeLinfo/?controller=Neuralink&action=showPageCurl\n\n";
+echo "   Link : curl.exe http://localhost/NuitDeLinfo/?controller=SalleNeuralink&action=showPageCurl\n\n";
 
 echo "====================================\n";
 echo "Bonne visite au Musée des Réussites !\n";
