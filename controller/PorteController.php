@@ -3,39 +3,38 @@
 
 class PorteController
 {
-    private $manager;
-
-    public function __construct()
+    public static function afficherPortes($params)
     {
-        $this->manager = new PorteManager();
+        $manager = new PorteManager();
+        $portes = $manager->getPortes();
+
+        require ROOT_PATH . '/view/porte/liste.php';
     }
 
-    public function afficherPortes()
-    {
-        $portes = $this->manager->getPortes();
-        require "view/porte/liste.php";
-    }
-
-    public function ajouterPorte()
+    public static function ajouterPorte($params)
     {
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+
+            $manager = new PorteManager();
+
             $sens = $_POST['sensTirage'] ?? '';
 
             if (!in_array($sens, ['tirer', 'pousser'], true)) {
                 die("Sens de tirage invalide.");
             }
 
-            $this->manager->ajouterPorte(
+            $manager->ajouterPorte(
                 trim($_POST['nom']),
                 $_POST['latitude'],
                 $_POST['longitude'],
                 $sens
             );
 
-            header("Location: index.php?controller=porte&action=afficherPortes");
+            header('Location: ' . BASE_URL .
+                '/index.php?controller=Porte&action=afficherPortes');
             exit;
         }
 
-        require "view/porte/ajouter.php";
+        require ROOT_PATH . '/view/porte/ajouter.php';
     }
 }
