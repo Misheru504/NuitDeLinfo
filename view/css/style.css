@@ -197,25 +197,22 @@ a {
 .cartouche-image {
     position: relative;
     width: 100%;
-    height: 210px;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
     background-color: var(--papier-ombre);
     border-bottom: 4px solid var(--violet);
 }
 
-/* Photo « d'époque » au repos, elle reprend ses couleurs au survol :
-   on passe du souvenir au présent. */
+/* Photo affichée en couleurs, légèrement agrandie au survol */
 .cartouche-image img {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: sepia(0.55) saturate(0.8) contrast(1.05);
-    transition: filter 0.5s ease, transform 0.5s ease;
+    transition: transform 0.5s ease;
 }
 
 .cartouche:hover .cartouche-image img {
-    filter: none;
     transform: scale(1.03);
 }
 
@@ -223,15 +220,15 @@ a {
 .cartouche-image::before {
     content: "INV. N\00B0 " counter(inventaire, decimal-leading-zero);
     position: absolute;
-    left: 10px;
-    bottom: 10px;
+    left: 8px;
+    bottom: 8px;
     z-index: 2;
-    padding: 3px 8px;
+    padding: 2px 6px;
     font-family: var(--font-futur);
-    font-size: 11px;
+    font-size: 10px;
     letter-spacing: 0.12em;
     color: var(--cyan);
-    background-color: rgba(16, 25, 54, 0.85);
+    background-color: rgba(16, 25, 54, 0.7);
     border: 1px solid var(--cyan);
     border-radius: 2px;
 }
