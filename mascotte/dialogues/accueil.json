@@ -15,10 +15,6 @@
                     "label": "Voir le programme",
                     "action": "navigate",
                     "url": "/programme"
-                },
-                {
-                    "label": "Plus tard !",
-                    "action": "close"
                 }
             ]
         },
