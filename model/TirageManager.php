@@ -47,7 +47,7 @@ class TirageManager
 
 public function compterPersonnesTrollees()
 {
-    $sql = "SELECT COUNT(DISTINCT T.id_personne)
+    $sql = "SELECT COUNT(*)
             FROM Tirage T
             INNER JOIN Porte P ON T.id_porte = P.id
             WHERE T.sensTirage <> P.sensTirage";
