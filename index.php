@@ -83,10 +83,6 @@
             return true;
         }
 
-        // Les navigateurs Chromium, Firefox et Safari récents envoient Sec-Fetch-Mode
-        if (!isset($_SERVER['HTTP_SEC_FETCH_MODE']) || !isset($_SERVER['HTTP_ACCEPT_LANGUAGE'])) {
-            return true;
-        }
 
         return false;
     }
