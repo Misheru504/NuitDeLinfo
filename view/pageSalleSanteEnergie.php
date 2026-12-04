@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="view/css/style.css">
     <link rel="stylesheet" href="view/css/footer.css">
     <link rel="stylesheet" href="view/css/banniere.css">
-    <link rel="stylesheet" href="view/css/style.css">
     <title>Salle Santé & Énergie</title>
 </head>
 <body>
