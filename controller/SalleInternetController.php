@@ -12,6 +12,6 @@ class SalleInternetController
             $lesReussites[0], // ID 1 : Smartphone à écran tactile
             $lesReussites[2], // ID 3 : Intelligence Artificielle Générative
         ];
-        require __DIR__ . '/../view/pageSalleInternet.php';
+        require __DIR__ . '/../view/pageSalleInternet.php'; //accès à la page : http://localhost/NuitDeLinfo/index.php?controller=salleInternet&action=showPage
     }
 }

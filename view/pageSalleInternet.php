@@ -6,7 +6,6 @@
     <link rel="stylesheet" href="view/css/footer.css">
     <link rel="stylesheet" href="view/css/banniere.css">
     <link rel="stylesheet" href="view/css/style.css">
-    <link rel="stylesheet" href="view/css/salleInternet.css">
     <title>Salle Internet</title>
 </head>
 <body>
