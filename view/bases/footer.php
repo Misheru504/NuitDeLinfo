@@ -12,7 +12,7 @@
         <div class="footer-section">
             <h3>Les participants</h3>
             <div class="participants">
-                Test1 Test2
+                BTS-SIO MERMOZ
             </div>
         </div>
 
