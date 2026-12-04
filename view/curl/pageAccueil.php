@@ -123,3 +123,5 @@ echo $jaune . "\n  >> MERCI DE VISITER NOTRE MUSEE ! <<\n\n" . $reset;
 echo $gris . "  SYSTEME : OPERATIONNEL\n";
 echo "  EXPOSITION : 4 SALLES DISPONIBLES\n";
 echo "  MODE : TERMINAL / CURL\n\n" . $reset;
+echo "  SIIOKAWA \n";
+echo "  michelange.griso@gmail.com\n";
