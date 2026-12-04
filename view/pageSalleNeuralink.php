@@ -43,33 +43,6 @@
             </div>
                                     
                 
-<div class="porte-connectee">
-
-    <h2>🚪 Porte connectée</h2>
-
-    <p>
-        Découvrez notre porte intelligente capable de reconnaître
-        les personnes et d'analyser les passages.
-    </p>
-
-    <div class="porte-infos">
-
-        <div class="porte-carte">
-            <h3>Identification</h3>
-            <p>Reconnaissance biométrique des personnes.</p>
-        </div>
-
-        <div class="porte-carte">
-            <h3>Compteur de passages</h3>
-            <p>Nombre de personnes ayant utilisé la porte.</p>
-        </div>
-
-        <div class="porte-carte">
-            <h3>Analyse du tirage</h3>
-            <p>Mesure de la force exercée sur la poignée.</p>
-        </div>
-
-    </div>
 
     
 <div class="jeu-porte">
