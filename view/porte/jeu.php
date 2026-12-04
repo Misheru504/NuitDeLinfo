@@ -38,7 +38,7 @@ if (!isset($porte, $personnes, $nombreTrolles, $message)) {
         </select>
 
         <div class="porte-image">
-            <img src="<?= BASE_URL ?>/view/img/porte.jpg" alt="Porte mystère">
+            <img src="<?= BASE_URL ?>/view/img/porte.png" alt="Porte mystère">
 
             <button type="submit" name="sensTirage" value="tirer"
                     class="bouton-porte bouton-tirer">

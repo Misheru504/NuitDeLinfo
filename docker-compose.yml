@@ -1,7 +1,10 @@
 services:
   ndi-site:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile
     image: ndi_dockerhub/ndi-site:latest
     container_name: ndi_site
     ports:
       - "8080:8080"
+    restart: unless-stopped
