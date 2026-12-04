@@ -71,24 +71,46 @@
 
     </div>
 
-    <div class="jeu-porte">
-
-    <h2>Le défi de la porte mystère</h2>
-    <p>Alors, faut-il tirer ou pousser ? À toi de découvrir !</p>
+    
+<div class="jeu-porte">
 
     <div class="porte-image">
-
         <img src="view/image/porte.png" alt="Porte mystère">
 
-        <button type="button" class="bouton-porte bouton-tirer">
-            TIRER
-        </button>
+        <form method="POST" action="<?= BASE_URL ?>/index.php?controller=Porte&action=jouer">
+            <input type="hidden" name="csrf_token"
+                   value="<?= htmlspecialchars($_SESSION['csrf_token']) ?>">
 
-        <button type="button" class="bouton-porte bouton-pousser">
-            POUSSER
-        </button>
+            <select name="id_personne" required>
+                <option value="">Choisir un joueur</option>
+                <?php foreach ($personnes as $personne) : ?>
+                    <option value="<?= (int) $personne['id'] ?>">
+                        <?= htmlspecialchars($personne['prenom'] . ' ' . $personne['nom']) ?>
+                    </option>
+                <?php endforeach; ?>
+            </select>
 
+            <button type="submit" name="sensTirage" value="tirer"
+                    class="bouton-porte bouton-tirer">
+                TIRER
+            </button>
+
+            <button type="submit" name="sensTirage" value="pousser"
+                    class="bouton-porte bouton-pousser">
+                POUSSER
+            </button>
+        </form>
     </div>
+
+    <?php if (!empty($message)) : ?>
+        <p class="message-jeu">
+            <?= htmlspecialchars($message) ?>
+        </p>
+    <?php endif; ?>
+
+    <p class="compteur-troll">
+        😈 Personnes trollées : <?= (int) ($nombreTrolles ?? 0) ?>
+    </p>
 
 </div>
 
