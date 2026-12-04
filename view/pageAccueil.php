@@ -28,6 +28,9 @@
                         et les réussites futures de l'Humanité.
                     </p>
                 </div>
+                <div class = "titreCarte">
+                    Carte de visite Musée
+                </div>
             </div>
         </div>
         <?php require 'view/bases/footer.php'; ?>
