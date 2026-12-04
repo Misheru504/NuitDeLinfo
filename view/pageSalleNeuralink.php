@@ -47,40 +47,59 @@
     
 <div class="jeu-porte">
 
-    <div class="porte-image">
-        <img src="view/image/porte.png" alt="Porte mystère">
+    <h2>🚪 La porte mystère</h2>
 
-        <form method="POST" action="<?= BASE_URL ?>/index.php?controller=Porte&action=jouer">
-            <input type="hidden" name="csrf_token"
-                   value="<?= htmlspecialchars($_SESSION['csrf_token']) ?>">
+    <div class="contenu-porte">
 
-            <select name="id_personne" required>
-                <option value="">Choisir un joueur</option>
-                <?php foreach ($personnes as $personne) : ?>
-                    <option value="<?= (int) $personne['id'] ?>">
-                        <?= htmlspecialchars($personne['prenom'] . ' ' . $personne['nom']) ?>
-                    </option>
-                <?php endforeach; ?>
-            </select>
+        <!-- Image de la porte -->
+        <div class="porte-image">
+            <img src="view/image/porte.png" alt="Porte mystère">
+        </div>
 
-            <button type="submit" name="sensTirage" value="tirer"
-                    class="bouton-porte bouton-tirer">
-                TIRER
-            </button>
+        <!-- Choix du joueur et boutons -->
+        <div class="commandes-porte">
 
-            <button type="submit" name="sensTirage" value="pousser"
-                    class="bouton-porte bouton-pousser">
-                POUSSER
-            </button>
-        </form>
+            <form method="POST" action="<?= BASE_URL ?>/index.php?controller=Porte&action=jouer">
+
+                <input type="hidden" name="csrf_token"
+                       value="<?= htmlspecialchars($_SESSION['csrf_token']) ?>">
+
+                <label for="id_personne">Choisir un joueur :</label>
+
+                <select name="id_personne" id="id_personne" required>
+                    <option value="">Choisir un joueur</option>
+
+                    <?php foreach ($personnes as $personne) : ?>
+                        <option value="<?= (int) $personne['id'] ?>">
+                            <?= htmlspecialchars($personne['prenom'] . ' ' . $personne['nom']) ?>
+                        </option>
+                    <?php endforeach; ?>
+                </select>
+
+                <div class="boutons-porte">
+                    <button type="submit" name="sensTirage" value="tirer">
+                        TIRER
+                    </button>
+
+                    <button type="submit" name="sensTirage" value="pousser">
+                        POUSSER
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
     </div>
 
+    <!-- Résultat -->
     <?php if (!empty($message)) : ?>
         <p class="message-jeu">
             <?= htmlspecialchars($message) ?>
         </p>
     <?php endif; ?>
 
+    <!-- Compteur -->
     <p class="compteur-troll">
         😈 Personnes trollées : <?= (int) ($nombreTrolles ?? 0) ?>
     </p>
