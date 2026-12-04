@@ -12,7 +12,7 @@
         <div class="footer-section">
             <h3>Les participants</h3>
             <div class="participants">
-                BTS-SIO MERMOZ
+                SIIOKAWA - SIONION ( COMMIT FOR KOMI!!!)
             </div>
         </div>
 
