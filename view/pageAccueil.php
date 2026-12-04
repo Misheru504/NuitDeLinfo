@@ -38,7 +38,7 @@
                 </div>
 
                 <div class="containerMusee">
-                    <img src="view/img/muse.jpeg" alt="Carte du Musée des Réussites">
+                    <img src="img/muse.jpeg" alt="Carte du Musée des Réussites">
 
                     <!-- Salle 1 : Smartphones -->
                     <a href="1.php" class="zone salle1" title="Smartphones - Révolution Mobile"></a>
