@@ -1,0 +1,95 @@
+.mascotte-container {
+    position: fixed;
+    bottom: 20px;
+    z-index: 9999;
+
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.mascotte-container.right {
+    right: 20px;
+}
+
+.mascotte-container.left {
+    left: 20px;
+    flex-direction: row-reverse;
+}
+
+.mascotte-character {
+    width: 150px;
+    height: 190px;
+    object-fit: contain;
+    cursor: pointer;
+    animation: mascotte-float 3s ease-in-out infinite;
+}
+
+.mascotte-window {
+    display: none;
+    width: 280px;
+    padding: 18px;
+
+    background: white;
+    border: 2px solid #333;
+    border-radius: 16px;
+
+    box-shadow: 0 5px 20px #0002;
+    position: relative;
+}
+
+.mascotte-window.active {
+    display: block;
+    animation: mascotte-appear .2s ease-out;
+}
+
+.mascotte-close {
+    position: absolute;
+    top: 5px;
+    right: 8px;
+    border: 0;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.mascotte-text {
+    margin-bottom: 15px;
+    padding-right: 15px;
+    line-height: 1.5;
+}
+
+.mascotte-choices {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mascotte-choices button {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f7f7f7;
+    cursor: pointer;
+    text-align: left;
+}
+
+.mascotte-choices button:hover {
+    background: #e9e9ff;
+}
+
+@keyframes mascotte-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+}
+
+@keyframes mascotte-appear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
