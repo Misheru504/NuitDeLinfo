@@ -9,6 +9,8 @@ class Mascotte {
 
         this.dialogues = {};
         this.currentDialogue = null;
+        this.storageKey = "komi-lowered";
+        this.lowered = this.loadLowered();
 
         this.init();
     }
@@ -30,7 +32,7 @@ class Mascotte {
 
     render() {
         this.element.innerHTML = `
-            <div class="mascotte-container ${this.config.position}">
+            <div class="mascotte-container ${this.config.position}${this.lowered ? " lowered" : ""}">
 
                 <div class="mascotte-window">
                     <div class="mascotte-text"></div>
@@ -38,9 +40,13 @@ class Mascotte {
                     <div class="mascotte-choices"></div>
                 </div>
 
-                <img class="mascotte-character"
-                     src="mascotte/assets/sprites/idle.jpg"
-                     alt="Mascotte">
+                <div class="mascotte-perso">
+                    <button class="mascotte-toggle" type="button"></button>
+
+                    <img class="mascotte-character"
+                         src="mascotte/assets/sprites/idle.jpg"
+                         alt="Komi, la mascotte">
+                </div>
 
             </div>
         `;
@@ -49,6 +55,48 @@ class Mascotte {
         this.character = this.element.querySelector(".mascotte-character");
         this.text = this.element.querySelector(".mascotte-text");
         this.choices = this.element.querySelector(".mascotte-choices");
+        this.container = this.element.querySelector(".mascotte-container");
+        this.toggleButton = this.element.querySelector(".mascotte-toggle");
+
+        this.toggleButton.addEventListener("click", () => this.setLowered(!this.lowered));
+        this.character.addEventListener("click", () => {
+            if (this.lowered) this.setLowered(false);
+        });
+
+        this.updateToggle();
+
+        // Active les transitions après le premier affichage (pas d'animation au chargement)
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+            this.container.classList.add("ready");
+        }));
+    }
+
+    loadLowered() {
+        try {
+            return localStorage.getItem(this.storageKey) === "1";
+        } catch {
+            return false;
+        }
+    }
+
+    setLowered(lowered) {
+        this.lowered = lowered;
+        this.container.classList.toggle("lowered", lowered);
+        this.updateToggle();
+
+        try {
+            localStorage.setItem(this.storageKey, lowered ? "1" : "0");
+        } catch {
+            // stockage indisponible : le choix ne sera simplement pas mémorisé
+        }
+    }
+
+    updateToggle() {
+        const label = this.lowered ? "Faire revenir Komi" : "Baisser Komi";
+        this.toggleButton.textContent = this.lowered ? "▴" : "▾";
+        this.toggleButton.setAttribute("aria-label", label);
+        this.toggleButton.title = label;
+        this.toggleButton.setAttribute("aria-expanded", String(!this.lowered));
     }
 
     showDialogue(id) {
