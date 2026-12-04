@@ -45,7 +45,7 @@
             "text": "Et voilà, tu as fait le tour du musée ! Merci de m'avoir accompagnée. Passe de belles fêtes, et reviens quand tu veux.",
             "emotion": "happy",
             "choices": [
-                { "label": "Retour à l'accueil", "action": "navigate", "url": "index.php?controller=accueil&action=showPage" },
+                { "label": "Retour à l'accueil", "action": "navigate", "url": "accueil" },
                 { "label": "Revoir la salle", "next": "welcome" }
             ]
         }

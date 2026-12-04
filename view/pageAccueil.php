@@ -39,22 +39,22 @@
             <div class="containerMusee">
                 <img src="img/muse.jpeg" alt="Carte du Musée des Réussites">
                 <!-- Salle 1 : Internet -->
-                <a href="index.php?controller=salleInternet&action=showPage"
+                <a href="salle-internet"
                    class="zone salle1"
                    title="Internet - Réseau mondial">
                 </a>
                 <!-- Salle 2 : Neuralink -->
-                <a href="index.php?controller=salleNeuralink&action=showPage"
+                <a href="salle-neuralink"
                    class="zone salle2"
                    title="Neuralink / Interface Cerveau-Machine">
                 </a>
                 <!-- Salle 3 : Santé / Énergie -->
-                <a href="index.php?controller=salleSanteEnergie&action=showPage"
+                <a href="salle-sante-energie"
                    class="zone salle3"
                    title="Santé / Énergie - Innovation Durable">
                 </a>
                 <!-- Salle 4 : Espace -->
-                <a href="index.php?controller=salleEspace&action=showPage"
+                <a href="salle-espace"
                    class="zone salle4"
                    title="Espace - Exploration et Mars">
                 </a>

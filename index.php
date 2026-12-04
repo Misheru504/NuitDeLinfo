@@ -25,6 +25,11 @@
         $action = DEFAULT_ACTION;
     }
 
+    if(ressembleAUnClientCli())
+    {
+        $action.='Curl';
+    }
+
     // s'il y a des paramètres en + de controller et action :
     // ils sont stockés dans un array nommé $params
     $params = array();
@@ -67,6 +72,24 @@
         print_r('Le controller n\'existe pas');
     }
 
+    /**
+     * Indique si la requête ressemble à un client HTTP en ligne de commande plutôt qu'à un navigateur.
+    */
+    function ressembleAUnClientCli(): bool
+    {
+        $ua = $_SERVER['HTTP_USER_AGENT'] ?? '';
+
+        if ($ua === '' || preg_match('#^(curl|wget|python-requests|httpie)/#i', $ua)) {
+            return true;
+        }
+
+        // Les navigateurs Chromium, Firefox et Safari récents envoient Sec-Fetch-Mode
+        if (!isset($_SERVER['HTTP_SEC_FETCH_MODE']) || !isset($_SERVER['HTTP_ACCEPT_LANGUAGE'])) {
+            return true;
+        }
+
+        return false;
+    }
 ?>
 
 

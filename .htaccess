@@ -1,0 +1,10 @@
+RewriteEngine On
+# Cacher l'arborescence Apache
+Options -Indexes
+
+# Authentification
+RewriteRule ^accueil?$ index.php [NC,QSA,L]
+RewriteRule ^salle-espace?$ index.php?controller=SalleEspace&action=showPage [NC,QSA,L]
+RewriteRule ^salle-internet?$ index.php?controller=SalleInternet&action=showPage [NC,QSA,L]
+RewriteRule ^salle-neuralink?$ index.php?controller=SalleNeuralink&action=showPage [NC,QSA,L]
+RewriteRule ^salle-sante-energie?$ index.php?controller=SalleSanteEnergie&action=showPage [NC,QSA,L]

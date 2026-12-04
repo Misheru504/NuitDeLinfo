@@ -22,17 +22,17 @@
             "text": "Internet, Neuralink, Santé & Énergie et Espace. Clique sur une salle de la carte, ou choisis ici !",
             "emotion": "nerd",
             "choices": [
-                { "label": "Salle Internet", "action": "navigate", "url": "index.php?controller=salleInternet&action=showPage" },
-                { "label": "Salle Neuralink", "action": "navigate", "url": "index.php?controller=salleNeuralink&action=showPage" },
-                { "label": "Salle Santé & Énergie", "action": "navigate", "url": "index.php?controller=salleSanteEnergie&action=showPage" },
-                { "label": "Salle Espace", "action": "navigate", "url": "index.php?controller=salleEspace&action=showPage" }
+                { "label": "Salle Internet", "action": "navigate", "url": "salle-internet" },
+                { "label": "Salle Neuralink", "action": "navigate", "url": "salle-neuralink" },
+                { "label": "Salle Santé & Énergie", "action": "navigate", "url": "salle-sante-energie" },
+                { "label": "Salle Espace", "action": "navigate", "url": "salle-espace" }
             ]
         },
         "conseil": {
             "text": "Commence par la salle Internet, c'est la plus proche de ton quotidien. Et garde l'Espace pour la fin… c'est ma préférée.",
             "emotion": "wink",
             "choices": [
-                { "label": "Allons-y !", "action": "navigate", "url": "index.php?controller=salleInternet&action=showPage" },
+                { "label": "Allons-y !", "action": "navigate", "url": "salle-internet" },
                 { "label": "Je veux choisir moi-même", "next": "salles" }
             ]
         },

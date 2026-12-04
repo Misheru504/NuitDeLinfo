@@ -1,5 +1,5 @@
 <div class="banniere">
-    <a href="index.php?controller=Accueil&action=showPage" class="lien-logo">
+    <a href="accueil" class="lien-logo">
         <div class="logo">
             <img src="img/logo.png" alt="Logo du musée">
 

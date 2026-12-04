@@ -45,8 +45,8 @@
             "text": "Il reste une salle, et c'est ma préférée : l'Espace ! Tu viens ?",
             "emotion": "happy",
             "choices": [
-                { "label": "Salle Espace", "action": "navigate", "url": "index.php?controller=salleEspace&action=showPage" },
-                { "label": "Retour à l'accueil", "action": "navigate", "url": "index.php?controller=accueil&action=showPage" }
+                { "label": "Salle Espace", "action": "navigate", "url": "salle-espace" },
+                { "label": "Retour à l'accueil", "action": "navigate", "url": "accueil" }
             ]
         }
     }

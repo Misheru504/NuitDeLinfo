@@ -45,8 +45,8 @@
             "text": "On continue ? La salle Neuralink est juste à côté, et elle risque de te surprendre.",
             "emotion": "idle",
             "choices": [
-                { "label": "Salle Neuralink", "action": "navigate", "url": "index.php?controller=salleNeuralink&action=showPage" },
-                { "label": "Retour à l'accueil", "action": "navigate", "url": "index.php?controller=accueil&action=showPage" }
+                { "label": "Salle Neuralink", "action": "navigate", "url": "salle-neuralink" },
+                { "label": "Retour à l'accueil", "action": "navigate", "url": "accueil" }
             ]
         }
     }

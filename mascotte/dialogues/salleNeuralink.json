@@ -44,8 +44,8 @@
             "text": "Prochain arrêt : Santé & Énergie. Des inventions qui sauvent des vies et qui pourraient sauver la planète.",
             "emotion": "idle",
             "choices": [
-                { "label": "Salle Santé & Énergie", "action": "navigate", "url": "index.php?controller=salleSanteEnergie&action=showPage" },
-                { "label": "Retour à l'accueil", "action": "navigate", "url": "index.php?controller=accueil&action=showPage" }
+                { "label": "Salle Santé & Énergie", "action": "navigate", "url": "salle-sante-energie" },
+                { "label": "Retour à l'accueil", "action": "navigate", "url": "accueil" }
             ]
         }
     }
