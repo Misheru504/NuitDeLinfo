@@ -42,49 +42,114 @@
                 </div>
             </div>
                                     
-                <div class="porte-connectee">
+                
+<div class="porte-connectee">
 
-                    <h2>🚪 Porte connectée</h2>
+    <h2>🚪 Porte connectée</h2>
 
-                    <p>
-                        Découvrez notre porte intelligente capable de reconnaître
-                        les personnes et d'analyser les passages.
-                    </p>
+    <p>
+        Découvrez notre porte intelligente capable de reconnaître
+        les personnes et d'analyser les passages.
+    </p>
 
-                    <div class="porte-infos">
+    <div class="porte-infos">
 
-                        <div class="porte-carte">
-                            <h3>Identification</h3>
-                            <p>Reconnaissance biométrique des personnes.</p>
-                        </div>
+        <div class="porte-carte">
+            <h3>Identification</h3>
+            <p>Reconnaissance biométrique des personnes.</p>
+        </div>
 
-                        <div class="porte-carte">
-                            <h3>Compteur de passages</h3>
-                            <p>Nombre de personnes ayant utilisé la porte.</p>
-                        </div>
+        <div class="porte-carte">
+            <h3>Compteur de passages</h3>
+            <p>Nombre de personnes ayant utilisé la porte.</p>
+        </div>
 
-                        <div class="porte-carte">
-                            <h3>Analyse du tirage</h3>
-                            <p>Mesure de la force exercée sur la poignée.</p>
-                        </div>
+        <div class="porte-carte">
+            <h3>Analyse du tirage</h3>
+            <p>Mesure de la force exercée sur la poignée.</p>
+        </div>
 
-                    </div>
+    </div>
 
-                    <div class="porte-actions">
-                        <a href="<?= BASE_URL ?>/index.php?controller=Personne&action=afficherPersonnes">
-                            Gestion des personnes
-                        </a>
+    <div class="jeu-porte">
 
-                        <a href="<?= BASE_URL ?>/index.php?controller=Porte&action=afficherPortes">
-                            Gestion des portes
-                        </a>
+        <h2>Le défi de la porte mystère</h2>
+        <p>Alors, faut-il tirer ou pousser ? À toi de découvrir !</p>
 
-                        <a href="<?= BASE_URL ?>/index.php?controller=Tirage&action=afficherTirages">
-                            Historique des passages
-                        </a>
-                    </div>
+        <?php
+        $porteManager = new PorteManager();
+        $tirageManager = new TirageManager();
+        $personneManager = new PersonneManager();
 
+        $portes = $porteManager->getPortes();
+        $personnes = $personneManager->getPersonnes();
+
+        if (!empty($portes)) :
+            $porte = $portes[0];
+            $nombreTrolles = $tirageManager->compterPersonnesTrollees();
+        ?>
+
+            <form method="POST"
+                  action="<?= BASE_URL ?>/index.php?controller=Porte&action=jouer">
+
+                <input type="hidden" name="csrf_token"
+                       value="<?= htmlspecialchars($_SESSION['csrf_token']) ?>">
+
+                <label for="personne">Qui tente sa chance ?</label>
+
+                <select name="id_personne" id="personne" required>
+                    <option value="">Choisir une personne</option>
+
+                    <?php foreach ($personnes as $personne) : ?>
+                        <option value="<?= (int) $personne['id'] ?>">
+                            <?= htmlspecialchars($personne['prenom'] . ' ' . $personne['nom']) ?>
+                        </option>
+                    <?php endforeach; ?>
+                </select>
+
+                <div class="porte-image">
+                    <img src="<?= BASE_URL ?>/view/image/porte.png"
+                         alt="Porte mystère">
+
+                    <button type="submit" name="sensTirage" value="tirer"
+                            class="bouton-porte bouton-tirer">
+                        TIRER
+                    </button>
+
+                    <button type="submit" name="sensTirage" value="pousser"
+                            class="bouton-porte bouton-pousser">
+                        POUSSER
+                    </button>
                 </div>
+
+            </form>
+
+            <p class="compteur-troll">
+                Personnes trollées : <?= (int) $nombreTrolles ?>
+            </p>
+
+        <?php else : ?>
+            <p>Aucune porte n'est enregistrée dans la base de données.</p>
+        <?php endif; ?>
+
+    </div>
+
+    <div class="porte-actions">
+        <a href="<?= BASE_URL ?>/index.php?controller=Personne&action=afficherPersonnes">
+            Gestion des personnes
+        </a>
+
+        <a href="<?= BASE_URL ?>/index.php?controller=Porte&action=afficherPortes">
+            Gestion des portes
+        </a>
+
+        <a href="<?= BASE_URL ?>/index.php?controller=Tirage&action=afficherTirages">
+            Historique des passages
+        </a>
+    </div>
+
+</div>
+
 
         </div>
     </div>
