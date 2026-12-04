@@ -16,8 +16,6 @@
         <div class="texte">
             <h2>Salle 2 — Salle Espace</h2>
             <div class="insideContent">
-                <p>point</p>
-
                 <div class="cartouches-container">
                     <?php foreach ($reussitesSalleEspace as $reussite): ?>
                         <article class="cartouche">
