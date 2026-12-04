@@ -1,0 +1,7 @@
+services:
+  ndi-site:
+    build: .
+    image: ndi_dockerhub/ndi-site:latest
+    container_name: ndi_site
+    ports:
+      - "8080:8080"
