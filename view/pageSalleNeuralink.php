@@ -41,9 +41,6 @@
                     <?php endforeach; ?>
                 </div>
             </div>
-                                    
-                
-<h2 class="titre-porte"> La porte mystère</h2>
     
 <div class="jeu-porte">
 
