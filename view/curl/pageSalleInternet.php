@@ -1,47 +1,30 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="view/css/footer.css">
-    <link rel="stylesheet" href="view/css/banniere.css">
-    <link rel="stylesheet" href="view/css/style.css">
-    <title>Salle Internet</title>
-</head>
-<body>
-    <?php require 'view/bases/banniere.php'; ?>
 
-    <div class="content">
-        <div class="texte">
-            <h2>Salle 1 — Salle Internet</h2>
-            <div class="insideContent">
-                <p>point</p>
+<?php
+header('Content-Type: text/plain; charset=UTF-8');
 
-                <div class="cartouches-container">
-                    <?php foreach ($reussitesSalleInternet as $reussite): ?>
-                        <article class="cartouche">
-                            <div class="cartouche-image">
-                                <img
-                                    src="img/<?= htmlspecialchars($reussite->getPhoto()) ?>"
-                                    alt="<?= htmlspecialchars($reussite->getTitre()) ?>"
-                                >
-                            </div>
-                            <div class="cartouche-infos">
-                                <h3><?= htmlspecialchars($reussite->getTitre()) ?></h3>
-                                <p class="cartouche-auteur">
-                                    <strong>Inventeur :</strong> <?= htmlspecialchars($reussite->getInventeur()) ?>
-                                </p>
-                                <p class="cartouche-legende">
-                                    <?= htmlspecialchars($reussite->getLegende()) ?>
-                                </p>
-                            </div>
-                        </article>
-                    <?php endforeach; ?>
-                </div>
-            </div>
-        </div>
-    </div>
+echo "====================================\n";
+echo "          SALLE INTERNET\n";
+echo "====================================\n\n";
 
-    <?php require 'view/bases/footer.php'; ?>
-</body>
-</html>
+echo "Bienvenue dans la Salle Internet !\n";
+echo "Découvrez les grandes inventions et évolutions d'Internet.\n\n";
+
+if (!empty($reussitesSalleInternet)) {
+    foreach ($reussitesSalleInternet as $reussite) {
+
+        echo "------------------------------------\n";
+        echo strtoupper($reussite->getTitre()) . "\n";
+        echo "------------------------------------\n";
+
+        echo "Inventeur : " . $reussite->getInventeur() . "\n\n";
+
+        echo "Description :\n";
+        echo $reussite->getLegende() . "\n\n";
+    }
+} else {
+    echo "Aucune réussite n'est disponible dans cette salle.\n\n";
+}
+
+echo "====================================\n";
+echo "Fin de la visite de la Salle Internet\n";
+echo "====================================\n";
