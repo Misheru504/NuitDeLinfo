@@ -44,7 +44,7 @@ class Mascotte {
                     <button class="mascotte-toggle" type="button"></button>
 
                     <img class="mascotte-character"
-                         src="mascotte/assets/sprites/idle.jpg"
+                         src="mascotte/assets/sprites/idle.png"
                          alt="Komi, la mascotte">
                 </div>
 
@@ -132,7 +132,7 @@ class Mascotte {
 
     setEmotion(emotion) {
         this.character.src =
-            `mascotte/assets/sprites/${emotion}.jpg`;
+            `mascotte/assets/sprites/${emotion}.png`;
     }
 
     handleChoice(choice) {

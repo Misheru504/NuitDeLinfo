@@ -27,7 +27,7 @@
         },
         "fusion": {
             "text": "Le réacteur thermonucléaire reproduit ce qui se passe au cœur du Soleil : la fusion. Beaucoup d'énergie, presque pas de déchets.",
-            "emotion": "surprised",
+            "emotion": "tsundere",
             "choices": [
                 { "label": "Un Soleil sur Terre ?", "next": "fusion_detail" },
                 { "label": "Salle suivante", "next": "suite" }
@@ -43,7 +43,7 @@
         },
         "suite": {
             "text": "Il reste une salle, et c'est ma préférée : l'Espace ! Tu viens ?",
-            "emotion": "happy",
+            "emotion": "shy",
             "choices": [
                 { "label": "Salle Espace", "action": "navigate", "url": "salle-espace" },
                 { "label": "Retour à l'accueil", "action": "navigate", "url": "accueil" }

@@ -1,100 +1,94 @@
-.content {
-    margin: 60px auto;
-    width: 80%;
-    min-height: 600px;
-    background: linear-gradient(135deg, #101936, #29205c);
-    border-radius: 20px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
-    padding-bottom: 60px;
-}
-.texte {
-    padding-top: 60px;
-    margin-left: 5%;
-    margin-right: 5%;
-}
-.texte h2 {
-    color: white;
-    font-size: 32px;
-    font-weight: bold;
-    margin-bottom: 35px;
-    padding-left: 20px;
-}
-.insideContent {
-    margin-left: 5%;
-    width: 90%;
-    background-color: #f0f2f8;
-    border-radius: 15px;
-    padding: 25px;
-    box-sizing: border-box;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
-}
-.insideContent p {
-    color: #252b45;
-    font-size: 18px;
-    line-height: 1.8;
-    text-align: justify;
-    margin: 0;
-}
-/* CARTE INTERACTIVE */
+/* ===== Page d'accueil : carte interactive ===== */
+
 .titreCarte {
-    padding-top: 5%;
-    padding-bottom: 25px;
-    color: #f0f2f8;
-    font-size: 25px;
-    font-weight: bold;
+    margin: 56px 0 52px;
     text-align: center;
+    font-family: var(--font-titre);
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--violet);
 }
-/* Conteneur de l'image */
+
+.titreCarte::after {
+    content: "> Cliquez sur une salle pour la visiter";
+    display: block;
+    margin-top: 6px;
+    font-family: var(--font-futur);
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--encre-douce);
+}
+
+/* Cadre façon tableau : passe-partout clair + baguette sombre.
+   Fait en box-shadow pour ne pas décaler les zones cliquables. */
 .containerMusee {
     position: relative;
-    width: 90%;
-    margin: auto;
+    width: calc(92% - 40px);
+    margin: 20px auto;
+    border-radius: 2px;
+    box-shadow:
+        0 0 0 14px var(--blanc),
+        0 0 0 15px var(--lavande),
+        0 0 0 21px var(--violet),
+        27px 27px 0 0 var(--lavande),
+        0 18px 40px 14px rgba(41, 32, 92, 0.12);
 }
-/* Image du musée */
+
+/* Cartouche du plan, posé sur le cadre */
+.containerMusee::before {
+    content: "PLAN \2014  NIVEAU 0";
+    position: absolute;
+    top: -30px;
+    left: 18px;
+    z-index: 2;
+    padding: 3px 10px;
+    font-family: var(--font-futur);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    color: var(--cyan-encre);
+    background-color: var(--blanc);
+    border: 1px solid var(--cyan-encre);
+    border-radius: 2px;
+}
+
 .containerMusee img {
+    display: block;
     width: 100%;
     height: auto;
-    display: block;
-    border-radius: 12px;
+    border-radius: 2px;
 }
+
 /* Zones cliquables */
 .zone {
     position: absolute;
     display: block;
     cursor: pointer;
-    border-radius: 8px;
-    transition: background-color 0.2s, box-shadow 0.2s;
+    border-radius: 4px;
+    transition: background-color 0.15s, box-shadow 0.15s;
 }
-/* Effet au survol */
-.zone:hover {
-    background-color: rgba(0, 200, 255, 0.20);
-    box-shadow: inset 0 0 0 3px #00d9ff;
+
+.zone:hover,
+.zone:focus-visible {
+    outline: none;
+    background-color: var(--cyan-voile);
+    box-shadow: inset 0 0 0 3px var(--cyan);
 }
+
 /* SALLE 1 : INTERNET */
-.salle1 {
-    left: 11.36%;
-    top: 7.8%;
-    width: 20.4%;
-    height: 28.9%;
-}
+.salle1 { left: 11.36%; top: 7.8%;  width: 20.4%; height: 28.9%; }
 /* SALLE 2 : NEURALINK / CONNECTÉ */
-.salle2 {
-    left: 31.8%;
-    top: 7.8%;
-    width: 60.5%;
-    height: 28.9%;
-}
+.salle2 { left: 31.8%;  top: 7.8%;  width: 60.5%; height: 28.9%; }
 /* SALLE 3 : SANTÉ / ÉNERGIE */
-.salle3 {
-    left: 7.8%;
-    top: 51.8%;
-    width: 39.1%;
-    height: 28.6%;
-}
+.salle3 { left: 7.8%;   top: 51.8%; width: 39.1%; height: 28.6%; }
 /* SALLE 4 : ESPACE */
-.salle4 {
-    left: 55%;
-    top: 39.1%;
-    width: 37.6%;
-    height: 41.7%;
+.salle4 { left: 55%;    top: 39.1%; width: 37.6%; height: 41.7%; }
+
+@media (max-width: 700px) {
+    .containerMusee {
+        width: calc(100% - 24px);
+        box-shadow:
+            0 0 0 8px var(--blanc),
+            0 0 0 12px var(--violet),
+            14px 14px 0 0 var(--lavande);
+    }
 }

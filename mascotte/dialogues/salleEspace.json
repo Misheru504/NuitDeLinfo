@@ -27,7 +27,7 @@
         },
         "mars": {
             "text": "Les premiers pas de l'Homme sur Mars… Un voyage de plusieurs mois pour poser le pied sur une autre planète. Ça me donne des frissons.",
-            "emotion": "surprised",
+            "emotion": "shy",
             "choices": [
                 { "label": "Tu voudrais y aller ?", "next": "mars_komi" },
                 { "label": "Terminer la visite", "next": "fin" }
@@ -43,7 +43,7 @@
         },
         "fin": {
             "text": "Et voilà, tu as fait le tour du musée ! Merci de m'avoir accompagnée. Passe de belles fêtes, et reviens quand tu veux.",
-            "emotion": "happy",
+            "emotion": "shy",
             "choices": [
                 { "label": "Retour à l'accueil", "action": "navigate", "url": "accueil" },
                 { "label": "Revoir la salle", "next": "welcome" }

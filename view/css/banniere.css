@@ -1,36 +1,177 @@
+/* ===== Bannière ===== */
+
 .banniere {
+    position: relative;
     width: 100%;
-    height: 160px;
-    background: linear-gradient(110deg, #3a2d6f, #33285a);
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+    background-color: var(--blanc);
+    border-bottom: 4px solid var(--violet);
+    box-shadow: 0 4px 0 var(--lavande);
+}
+
+/* Règle graduée : la frise du temps 2006 → 2046 */
+.banniere::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 4px;
+    height: 10px;
+    pointer-events: none;
+    background-image:
+        repeating-linear-gradient(90deg, rgba(41, 32, 92, 0.45) 0 1px, transparent 1px 120px),
+        repeating-linear-gradient(90deg, rgba(41, 32, 92, 0.22) 0 1px, transparent 1px 24px);
+    background-size: 100% 10px, 100% 5px;
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+
+.banniere-inner {
+    width: min(1180px, 90%);
+    margin: 0 auto;
+    padding: 22px 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px 40px;
+}
+
+.lien-logo {
+    text-decoration: none;
+    border-radius: var(--rayon);
 }
 
 .logo {
     display: flex;
     align-items: center;
-    height: 100%;
-    padding-left: 5%;
-    gap: 30px;
+    gap: 24px;
 }
 
 .logo img {
-    width: 110px;
-    height: 110px;
+    width: 96px;
+    height: 96px;
     object-fit: cover;
-    border-radius: 15px;
+    border-radius: var(--rayon);
+    border: 3px solid var(--violet);
+    box-shadow: 4px 4px 0 var(--lavande);
+    transition: transform 0.18s ease;
 }
 
-.titre {
-    color: white;
+.lien-logo:hover .logo img {
+    transform: rotate(-3deg);
 }
 
 .titre h1 {
-    font-size: 38px;
     margin: 0;
+    font-family: var(--font-titre);
+    font-size: 38px;
+    line-height: 1.1;
+    color: var(--violet);
 }
 
 .titre p {
-    color: #b9c5e8;
-    font-size: 16px;
-    margin-top: 10px;
+    margin: 8px 0 0;
+    font-family: var(--font-futur);
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    color: var(--cyan-encre);
+}
+
+/* ===== Navigation : plaques en relief ===== */
+
+.nav-salles {
+    counter-reset: salle;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.nav-plaque {
+    counter-increment: salle;
+    position: relative;
+    padding: 10px 18px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--encre);
+    background-color: var(--papier);
+    border: 1px solid var(--lavande);
+    border-radius: var(--rayon);
+    box-shadow:
+        inset 0 -3px 0 var(--papier-ombre),
+        0 4px 0 var(--lavande);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+/* Numéro de salle, comme sur un plan de musée */
+.nav-plaque::before {
+    content: counter(salle, decimal-leading-zero);
+    margin-right: 8px;
+    font-family: var(--font-futur);
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--cyan-encre);
+}
+
+.nav-plaque.active::before {
+    color: var(--cyan);
+}
+
+.nav-plaque:hover {
+    transform: translateY(-2px);
+    background-color: var(--blanc);
+    border-color: var(--violet-bord);
+    box-shadow:
+        inset 0 -3px 0 var(--papier-ombre),
+        0 6px 0 var(--violet-bord);
+}
+
+.nav-plaque:active {
+    transform: translateY(3px);
+    box-shadow:
+        inset 0 -1px 0 var(--papier-ombre),
+        0 1px 0 var(--violet-bord);
+}
+
+/* Salle courante : plaque enfoncée, liseré cyan */
+.nav-plaque.active {
+    transform: translateY(3px);
+    color: var(--papier);
+    background-color: var(--violet);
+    border-color: var(--violet-bord);
+    box-shadow:
+        inset 0 2px 4px rgba(5, 8, 22, 0.45),
+        inset 0 -3px 0 var(--cyan),
+        0 1px 0 var(--lavande);
+}
+
+@media (max-width: 700px) {
+    .banniere-inner {
+        width: 94%;
+        padding: 16px 0;
+    }
+
+    .logo {
+        gap: 14px;
+    }
+
+    .logo img {
+        width: 64px;
+        height: 64px;
+    }
+
+    .titre h1 {
+        font-size: 26px;
+    }
+
+    .titre p {
+        font-size: 13px;
+    }
+
+    .nav-plaque {
+        flex: 1 1 40%;
+        text-align: center;
+        padding: 9px 10px;
+        font-size: 14px;
+    }
 }
