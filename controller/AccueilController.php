@@ -6,4 +6,8 @@ class AccueilController
     {
         require __DIR__ . '/../view/pageAccueil.php';
     }
+    static function showPageCurl(): void
+    {
+        require __DIR__ . '/../view/curl/pageAccueil.php';
+    }
 }
