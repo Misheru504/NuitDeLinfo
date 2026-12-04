@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="view/css/style.css">
     <link rel="stylesheet" href="view/css/footer.css">
     <link rel="stylesheet" href="view/css/banniere.css">
+    <link rel="stylesheet" href="view/css/porte.css">
     <title>Salle Neuralink</title>
 </head>
 <body>
