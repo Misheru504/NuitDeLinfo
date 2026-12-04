@@ -3,3 +3,66 @@ body {
     padding: 0;
     width: 100%;
 }
+/* ===== Cartouches des salles ===== */
+
+.cartouches-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.cartouche {
+    flex: 1 1 300px;
+    background-color: #f0f2f8;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cartouche:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.cartouche-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.cartouche-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cartouche-infos {
+    padding: 20px;
+}
+
+.cartouche-infos h3 {
+    color: #252b45;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 0 12px 0;
+}
+
+.cartouche-auteur {
+    color: #252b45;
+    font-size: 16px;
+    margin: 0 0 10px 0;
+}
+
+.cartouche-auteur strong {
+    color: #29205c;
+}
+
+.cartouche-legende {
+    color: #252b45;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+    margin: 0;
+}
