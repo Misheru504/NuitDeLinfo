@@ -8,7 +8,6 @@ $liensSalles = [
 ];
 ?>
 <header class="banniere">
-    <link rel="icon" type="image/png" href="../img/logo.png">
     <div class="banniere-inner">
         <a href="accueil" class="lien-logo">
             <div class="logo">
