@@ -3,29 +3,27 @@
 
 class TirageController
 {
-    private $manager;
-
-    public function __construct()
+    public static function afficherTirages($params)
     {
-        $this->manager = new TirageManager();
+        $manager = new TirageManager();
+        $tirages = $manager->getTirages();
+
+        require ROOT_PATH . '/view/tirage/historique.php';
     }
 
-    public function afficherTirages()
-    {
-        $tirages = $this->manager->getTirages();
-        require "view/tirage/historique.php";
-    }
-
-    public function ajouterTirage()
+    public static function ajouterTirage($params)
     {
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+
             $sens = $_POST['sensTirage'] ?? '';
 
             if (!in_array($sens, ['tirer', 'pousser'], true)) {
                 die("Sens de tirage invalide.");
             }
 
-            $this->manager->ajouterTirage(
+            $manager = new TirageManager();
+
+            $manager->ajouterTirage(
                 (int) $_POST['id_porte'],
                 $_POST['date_tirage'],
                 (float) $_POST['forceTirage'],
@@ -33,7 +31,8 @@ class TirageController
                 $sens
             );
 
-            header("Location: index.php?controller=tirage&action=afficherTirages");
+            header('Location: ' . BASE_URL .
+                '/index.php?controller=Tirage&action=afficherTirages');
             exit;
         }
 
@@ -43,6 +42,6 @@ class TirageController
         $personnes = $personneManager->getPersonnes();
         $portes = $porteManager->getPortes();
 
-        require "view/tirage/ajouter.php";
+        require ROOT_PATH . '/view/tirage/ajouter.php';
     }
 }

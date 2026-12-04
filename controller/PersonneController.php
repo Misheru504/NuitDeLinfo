@@ -3,42 +3,44 @@
 
 class PersonneController
 {
-    private $manager;
-
-    public function __construct()
+    public static function afficherPersonnes($params)
     {
-        $this->manager = new PersonneManager();
+        $manager = new PersonneManager();
+        $personnes = $manager->getPersonnes();
+
+        require ROOT_PATH . '/view/personne/liste.php';
     }
 
-    public function afficherPersonnes()
-    {
-        $personnes = $this->manager->getPersonnes();
-        require "view/personne/liste.php";
-    }
-
-    public function ajouterPersonne()
+    public static function ajouterPersonne($params)
     {
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-            $this->manager->ajouterPersonne(
+
+            $manager = new PersonneManager();
+
+            $manager->ajouterPersonne(
                 trim($_POST['nom']),
                 trim($_POST['prenom']),
                 $_POST['date_naissance']
             );
 
-            header("Location: index.php?controller=personne&action=afficherPersonnes");
+            header('Location: ' . BASE_URL .
+                '/index.php?controller=Personne&action=afficherPersonnes');
             exit;
         }
 
-        require "view/personne/ajouter.php";
+        require ROOT_PATH . '/view/personne/ajouter.php';
     }
 
-    public function supprimerPersonne()
+    public static function supprimerPersonne($params)
     {
-        if (isset($_GET['id'])) {
-            $this->manager->supprimerPersonne((int) $_GET['id']);
+        if (isset($params['id'])) {
+
+            $manager = new PersonneManager();
+            $manager->supprimerPersonne((int)$params['id']);
         }
 
-        header("Location: index.php?controller=personne&action=afficherPersonnes");
+        header('Location: ' . BASE_URL .
+            '/index.php?controller=Personne&action=afficherPersonnes');
         exit;
     }
 }
