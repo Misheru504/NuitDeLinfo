@@ -1,0 +1,52 @@
+{
+    "start": "welcome",
+    "dialogues": {
+        "welcome": {
+            "text": "Salle Neuralink ! Ici, on parle d'une puce qui permet de relier le cerveau à un ordinateur. Rien que ça.",
+            "emotion": "surprised",
+            "choices": [
+                { "label": "Comment ça marche ?", "next": "fonctionnement" },
+                { "label": "Ça sert à quoi ?", "next": "utilite" }
+            ]
+        },
+        "fonctionnement": {
+            "text": "La puce N1 capte l'activité des neurones et la traduit en commandes. On pense « bouger le curseur »… et le curseur bouge.",
+            "emotion": "nerd",
+            "choices": [
+                { "label": "Ça sert à quoi ?", "next": "utilite" },
+                { "label": "Ça fait un peu peur…", "next": "peur" }
+            ]
+        },
+        "utilite": {
+            "text": "Elle aide surtout des personnes paralysées à utiliser un ordinateur ou un téléphone, juste par la pensée. C'est ça, la vraie réussite.",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Ça fait un peu peur…", "next": "peur" },
+                { "label": "Salle suivante", "next": "suite" }
+            ]
+        },
+        "peur": {
+            "text": "C'est normal de se poser des questions ! Une invention aussi puissante, ça demande des règles claires. Moi, je me contente de lire dans les pensées pour deviner ton cadeau de Noël.",
+            "emotion": "wink",
+            "choices": [
+                { "label": "Et alors, c'est quoi ?", "next": "cadeau" },
+                { "label": "Salle suivante", "next": "suite" }
+            ]
+        },
+        "cadeau": {
+            "text": "Hmm… je capte mal. Il faudra attendre le 25 comme tout le monde !",
+            "emotion": "happy",
+            "choices": [
+                { "label": "Salle suivante", "next": "suite" }
+            ]
+        },
+        "suite": {
+            "text": "Prochain arrêt : Santé & Énergie. Des inventions qui sauvent des vies et qui pourraient sauver la planète.",
+            "emotion": "idle",
+            "choices": [
+                { "label": "Salle Santé & Énergie", "action": "navigate", "url": "index.php?controller=salleSanteEnergie&action=showPage" },
+                { "label": "Retour à l'accueil", "action": "navigate", "url": "index.php?controller=accueil&action=showPage" }
+            ]
+        }
+    }
+}
