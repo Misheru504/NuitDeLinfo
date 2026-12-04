@@ -11,6 +11,11 @@
 </head>
 <body>
     <?php require 'view/bases/banniere.php'; ?>
+    <?php
+    $dialoguePath = 'mascotte/dialogues/accueil.json';
+    $positionMascotte = 'right';
+    require 'view/bases/mascotte.php';
+    ?>
     <div class="content">
         <div class="texte">
             <h2>Bienvenue au Musée des Réussites</h2>
